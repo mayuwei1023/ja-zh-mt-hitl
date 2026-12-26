@@ -1,0 +1,14 @@
+{
+  "model": "transformer_converged",
+  "BLEU": 9.64,
+  "chrF": 10.39,
+  "params": 466659526,
+  "epochs": 15,
+  "lr": 0.0001,
+  "d_model": 512,
+  "heads": 8,
+  "train_size": 50000,
+  "num_sentences": 2482,
+  "best_eval_loss": 4.6573,
+  "COMET": 0.6289
+}

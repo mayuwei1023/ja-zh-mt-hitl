@@ -1,0 +1,11 @@
+{
+  "model": "rnn",
+  "BLEU": 0.11,
+  "BLEU_tokenize": "char",
+  "chrF": 1.72,
+  "num_sentences": 2482,
+  "tau": 0.6,
+  "pct_routed_to_hitl": 100.0,
+  "mean_confidence": 0.0077,
+  "COMET": 0.4142
+}

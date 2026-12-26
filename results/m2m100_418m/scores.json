@@ -1,0 +1,9 @@
+{
+  "model": "m2m100_418m",
+  "hf_model": "facebook/m2m100_418M",
+  "lang_pair": "ja->zh",
+  "BLEU": 22.75,
+  "chrF": 20.18,
+  "num_sentences": 2482,
+  "COMET": 0.8562
+}

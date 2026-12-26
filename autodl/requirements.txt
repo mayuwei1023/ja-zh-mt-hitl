@@ -1,0 +1,19 @@
+# ===== Core =====
+torch>=2.1.0
+transformers>=4.44.0
+datasets>=2.19.0
+sentencepiece>=0.2.0
+accelerate>=0.33.0
+sacrebleu>=2.4.0
+unbabel-comet>=2.2.0
+numpy>=1.26.0
+pandas>=2.2.0
+tqdm>=4.66.0
+scikit-learn>=1.5.0
+
+# ===== Optional (only for data download from OPUS / faster tokenization) =====
+# pip install opusread        # alternative OPUS reader
+# pip install tokenizers>=0.19.0
+
+# ===== Reproducibility =====
+# Pin exact versions once verified, e.g. record `pip freeze > requirements.lock.txt`

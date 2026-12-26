@@ -1,0 +1,9 @@
+{
+  "source": "Tatoeba ja-zh_cn (v2021-08-07, via hf-mirror.com)",
+  "license": "CC BY 2.0 FR",
+  "seed": 42,
+  "train_original": 3362,
+  "dev": 1000,
+  "test": 1000,
+  "note": "dev.csv+test.csv subset only; for larger train, download train.csv.gz (873MB)"
+}

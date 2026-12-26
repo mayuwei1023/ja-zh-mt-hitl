@@ -1,0 +1,9 @@
+{
+  "model": "nllb_200_600m",
+  "hf_model": "facebook/nllb-200-distilled-600M",
+  "lang_pair": "jpn_Jpan->zho_Hans",
+  "BLEU": 18.92,
+  "chrF": 16.81,
+  "num_sentences": 2482,
+  "COMET": 0.8512
+}
